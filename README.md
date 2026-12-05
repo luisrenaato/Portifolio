@@ -4,7 +4,7 @@ Site pessoal de Luis Renato: apresentação, trajetória, projetos interativos e
 
 Portfólio no ar: [luisrenaato.github.io/Potifolio](https://luisrenaato.github.io/Potifolio/)
 
-![HTML5](https://img.shields.io/badge/HTML5--E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3--1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript--F7DF1E?style=flat&logo=javascript&logoColor=black) ![site](https://img.shields.io/badge/site-no_ar-brightgreen?style=flat)
+<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="30" alt="HTML5"></a> <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="30" alt="CSS3"></a> <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30" alt="JavaScript"></a>
 
 ## 📋 Sobre
 
