@@ -53,10 +53,10 @@ _Uma das artes da Dona Papuda, mascote do Grão a Grão, da galeria do site._
 
 | Tecnologia | Uso |
 |---|---|
-| HTML5 | Estrutura da página |
-| CSS3 | Estilos, animações e responsividade |
-| JavaScript (puro) | Partículas em canvas, cursor customizado, animações de rolagem e as janelas de projeto |
-| Google Fonts | Fontes Space Grotesk, IBM Plex Mono e Inter |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="18"> HTML5 | Estrutura da página |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="18"> CSS3 | Estilos, animações e responsividade |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18"> JavaScript (puro) | Partículas em canvas, cursor customizado, animações de rolagem e as janelas de projeto |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/googlefonts.svg" width="18"> Google Fonts | Fontes Space Grotesk, IBM Plex Mono e Inter |
 
 
 ---
