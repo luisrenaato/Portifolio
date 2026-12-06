@@ -1,5 +1,5 @@
 (function(){
-var ICO={bovi:"assets/icone-bovitech.svg",grao:"assets/icone-grao-a-grao.png",synth:"assets/icone-synth.svg"};
+var ICO={bovi:"assets/icone-bovitech.svg",grao:"assets/icone-grao-a-grao.png",synth:"assets/icone-synth.svg",artemis:"assets/icone-artemis.svg",santo:"assets/icone-santo.svg",rocket:"assets/icone-rocket.svg"};
 var PROJ=[
 {id:"bovi",n:"BoviTech",tag:"Dados e visualização · publicado",s:"Do campo à decisão: respostas de pesquisa viram gráficos.",b:"#0F3D2E",f:"#EDE7D9",a:"#D7C6A7",
  p:"Painel de dados para uma pesquisa acadêmica sobre bovinos. As respostas coletadas no formulário viram filtros por tema, gráficos interativos e um laboratório estatístico com histograma, boxplot, tabela de frequência e estatística descritiva.",
@@ -15,7 +15,22 @@ var PROJ=[
  p:"Um terminal retrô que lê as suas mãos pela câmera e transforma o gesto em som. A altura e o volume da nota vêm da posição da mão, e o painel mostra tudo em tempo real: telemetria, osciloscópio e o leitor de gestos. Dá para trocar a forma de onda, subir ou descer oitavas e silenciar.",
  st:[["Mão aberta","Controla a frequência: frequência baixa."],["Pinça","Toca a nota."],["Mão fechada","Silencia."]],
  stack:["Visão computacional","Web Audio","JavaScript","Interação"],pal:["#07140c","#5dff8f","#e4dcc4","#6b624d"],shot:"assets/synth-tela.webp",
- lk:[["Abrir o AIR/SYNTH","https://luisrenaato.github.io/Synth/"],["GitHub","https://github.com/luisrenaato"]]}
+ lk:[["Abrir o AIR/SYNTH","https://luisrenaato.github.io/Synth/"],["GitHub","https://github.com/luisrenaato/Synth"]]},
+{id:"artemis",n:"ARTEMIS",tag:"3D · espaço",s:"Onde pousar na Lua? O mapa decide.",b:"#0b1026",f:"#dfe6ff",a:"#8fb4ff",
+ p:"Navegador 3D de locais de pouso lunar: um terreno sintético da Lua é gerado por código e três locais candidatos são avaliados por segurança, inclinação e visibilidade do Sol e da Terra ao longo do tempo.",
+ st:[["Terreno","Um modelo digital de elevação sintético de 128×128 gera o relevo lunar."],["Análise","O núcleo calcula inclinação, rugosidade e segurança de cada local."],["Horizonte","O app mede o horizonte e a visibilidade do Sol e da Terra em cada ponto."],["Visualização","A cena 3D mostra a Lua, o terreno e os locais candidatos."]],
+ stack:["JavaScript","Three.js","HTML","CSS"],pal:["#0b1026","#1c2a52","#8fb4ff","#dfe6ff"],
+ lk:[["Código no GitHub","https://github.com/luisrenaato/ARTEMIS"]]},
+{id:"santo",n:"Santo Rebanho",tag:"Simulador 3D · missões",s:"Reprodução bovina em primeira pessoa.",b:"#17301f",f:"#e9f2e4",a:"#c9a86a",
+ p:"Simulador 3D em primeira pessoa das missões de reprodução bovina — PIV, IATF e transferência de embriões — com jornadas guiadas, etapas interativas e pontuação.",
+ st:[["Missão","Cada técnica de reprodução vira uma missão jogável."],["Jornada","O jogador avança por etapas, como coletar, avaliar e inseminar."],["Feedback","O simulador pontua as decisões e mostra o resultado de cada etapa."]],
+ stack:["JavaScript","Three.js","HTML","CSS"],pal:["#17301f","#2e5233","#c9a86a","#e9f2e4"],
+ lk:[["Abrir o simulador","https://luisrenaato.github.io/Santo-Rebanho-/"],["Código no GitHub","https://github.com/luisrenaato/Santo-Rebanho-"]]},
+{id:"rocket",n:"Rookie Rocket",tag:"Hackathon · NASA Space Apps",s:"Monte o foguete. Lance. Aprenda física de verdade.",b:"#101828",f:"#e8ecf4",a:"#ff5a3c",
+ p:"Jogo criado em 48 horas no NASA Space Apps Challenge Goiânia: o jogador monta um foguete, lança e aprende física espacial jogando. Projeto em equipe — eu cuidei de parte do desenvolvimento e da integração.",
+ st:[["Montagem","O jogador escolhe as peças e monta o foguete."],["Lançamento","A física decide se o foguete sobe, gira ou explode."],["Missão","Cada voo ensina um conceito de missão espacial."]],
+ stack:["Roblox","Web","Trabalho em equipe"],pal:["#101828","#2f6bff","#ff5a3c","#ffb03a"],
+ lk:[["Ver meus projetos","https://github.com/luisrenaato"]]}
 ];
 var IMGS=[["assets/dona-papuda-1.webp","Dona Papuda de óculos escuros"],["assets/dona-papuda-2.webp","Dona Papuda apresentando"],["assets/dona-papuda-3.webp","Dona Papuda caminhando"],["assets/dona-papuda-4.webp","Dona Papuda de mãos na cintura"]];
 var TRACOS=[["Silhueta","Uma galinha branca de barriga grande, arredondada e proeminente: é o que torna a Dona Papuda reconhecível de longe."],["Cores","Crista vermelha, bico e pés laranja sobre o corpo branco, dentro da paleta verde, bege e marrom do Grão a Grão."],["Contorno","Contornos ilustrados em preto, que dão peso e personalidade ao desenho."],["Expressão","Uma expressão marcante, divertida e carismática, e a frase “Papo cheio” que acompanha a marca."]];
