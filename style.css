@@ -339,3 +339,50 @@ dialog .x{background:var(--dacc)}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.grid article{padding:18px;border-radius:14px}.grid h3{font-size:19px}.grid p{font-size:14.5px;line-height:1.5}}
 @media(max-width:380px){.grid article{padding:14px}.grid h3{font-size:17px}.grid p{font-size:13.5px}}
 dialog #dc .tag,dialog #dc .lk{color:var(--dacc)}
+
+/* ===== v15: largura toda, imagens no início, flexível em tudo =====
+   Luis: no computador não ocupava a largura da tela e sobrava vazio à direita;
+   gostou do tamanho (altura). Agora a colagem e o conteúdo ocupam a largura
+   toda disponível, espaçados, no celular, tablet e computador. */
+:root{--pad:clamp(18px,4vw,64px)}
+main{max-width:1680px;width:100%;margin:0 auto;padding:0 var(--pad)}
+.marquee{margin:0 calc(var(--pad) * -1)}
+/* início: Rookie Rocket (foto real) + Grão a Grão + BoviTech (identidades à mão),
+   3 quadros lado a lado ocupando 100% da largura, sem vazio à direita */
+.collage{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-width:none!important;width:100%;
+ gap:clamp(12px,1.6vw,22px);align-items:stretch}
+.collage figure{height:clamp(230px,24vw,320px)!important;min-width:0}
+.collage .rookie-card{background:#c9d2dc}
+.collage .rookie-card img{object-fit:cover;object-position:50% 42%}
+.collage .c1{background:linear-gradient(160deg,#173d28,#0a1f16)}
+.collage .c1 img{object-fit:contain;object-position:50% 30%;padding:10px 10px 34px}
+.collage .identity img{width:58%;height:58%}
+.collage figcaption{max-width:calc(100% - 20px)}
+/* tablet: continua 3 lado a lado, largura toda, altura proporcional */
+@media(max-width:1024px) and (min-width:701px){
+ .collage figure{height:clamp(200px,30vw,260px)!important}
+ .collage figcaption{font-size:11px;padding:7px 9px}
+ .hero-row{grid-template-columns:1fr;gap:30px}
+ .intro{max-width:46ch}
+ .about-grid{grid-template-columns:1fr 1fr;gap:36px}
+}
+/* celular: Rookie em largura toda em cima; Grão + BoviTech lado a lado embaixo.
+   Nada sobra, nada vaza. */
+@media(max-width:700px){
+ .collage{grid-template-columns:1fr 1fr!important;gap:12px}
+ .collage .rookie-card{grid-column:1/-1;height:220px!important}
+ .collage .c1,.collage .c2{height:196px!important}
+ .collage figcaption{font-size:10.5px}
+ .marquee{margin:0 calc(var(--pad) * -1)}
+}
+@media(max-width:380px){
+ .collage .rookie-card{height:196px!important}
+ .collage .c1,.collage .c2{height:176px!important}
+}
+/* diálogo: foto real inteira, sem corte */
+#dc .shot img{object-fit:contain;max-height:460px;background:#d7dee6}
+.dlg-covil #dc .shot img{background:#160a0e}
+.dlg-grao #dc .shot img{background:#e9e2d4}
+.dlg-bovitech #dc .shot img{background:#e7ead9}
+.dlg-synth #dc .shot img{background:#eef1f8}
+@media(max-width:700px){.collage .c1 img{padding:8px 22px 56px}}
