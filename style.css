@@ -386,3 +386,25 @@ main{max-width:1680px;width:100%;margin:0 auto;padding:0 var(--pad)}
 .dlg-bovitech #dc .shot img{background:#e7ead9}
 .dlg-synth #dc .shot img{background:#eef1f8}
 @media(max-width:700px){.collage .c1 img{padding:8px 22px 56px}}
+
+/* ===== v16: hero só Grão a Grão + BoviTech, largura inteira do site =====
+   Luis: Rookie Rocket não entra no início (só nos projetos); os dois quadros
+   das identidades desenhadas à mão ocupam a largura toda, espaçados,
+   sem vazio à direita, no celular, tablet e computador. */
+.collage{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:none!important;width:100%;
+ gap:clamp(12px,1.8vw,24px);align-items:stretch}
+.collage figure{height:clamp(280px,26vw,360px)!important;min-width:0}
+.collage .c1 img{object-fit:contain;object-position:50% 30%;padding:14px 14px 40px}
+.collage .identity img{width:52%;height:64%}
+@media(max-width:1024px) and (min-width:701px){
+ .collage figure{height:clamp(230px,32vw,300px)!important}
+}
+@media(max-width:700px){
+ .collage{grid-template-columns:1fr 1fr!important;gap:12px}
+ .collage .c1,.collage .c2{height:212px!important}
+ .collage .c1 img{padding:8px 12px 58px}
+ .collage .identity img{width:66%;height:58%}
+}
+@media(max-width:380px){
+ .collage .c1,.collage .c2{height:188px!important}
+}

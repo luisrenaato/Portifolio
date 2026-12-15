@@ -6,7 +6,7 @@ var PROJ=[
 {n:"Grão a Grão",theme:"grao",tag:"Produto social",s:"Cada doação tem um destino. Nós conferimos.",img:"assets/grao-real.webp",
  p:"Transparência para doações de alimentos a orfanatos e lares de idosos. Fui a campo antes de desenhar: OVG, instituições e Ouvidoria. Minha parte: problema, proposta, funcionalidades, identidade e a mascote Dona Papuda, que eu desenhei.",
  stack:["Produto","UX/UI","Identidade visual"],lk:[["Abrir o site","https://luisrenaato.github.io/grao-a-grao/"],["GitHub","https://github.com/luisrenaato/grao-a-grao"]]},
-{n:"Synth — Libras",theme:"synth",tag:"Acessibilidade · visão computacional",s:"O alfabeto de Libras reconhecido pela câmera.",img:"assets/synth-real.webp",
+{n:"Synth — Libras",theme:"synth",tag:"Acessibilidade · visão computacional",s:"O alfabeto de Libras reconhecido pela câmera.",img:"assets/synth-camera.webp",
  p:"Reconhecimento do alfabeto de Libras pela câmera: 27 letras, 22 poses estáticas e 5 com movimento, em tempo real.",
  stack:["Visão computacional","MediaPipe","JavaScript"],lk:[["Abrir","https://luisrenaato.github.io/Synth/"],["GitHub","https://github.com/luisrenaato/Synth"]]},
 {n:"BoviTech",theme:"bovitech",tag:"Dados",s:"Do campo à decisão: pesquisa vira gráfico.",img:"assets/bovitech-real.webp",
