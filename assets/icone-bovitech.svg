@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" xmlns:c2pa="http://c2pa.org/manifest">
   <style>
     .bg { fill: #0F3D2E; }
-    .mark { fill: #EDE7D9; stroke: #EDE7D9; }
+    .mark { fill: #E6F0EA; stroke: #E6F0EA; }
     
   </style>
   <rect class="bg" width="256" height="256" rx="56"/>
