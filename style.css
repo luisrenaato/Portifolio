@@ -442,3 +442,25 @@ main{max-width:1680px;width:100%;margin:0 auto;padding:0 var(--pad)}
  .timeline p{grid-template-columns:82px 1fr;gap:12px;padding:15px 0}
  .timeline time{font-size:11px}
 }
+
+/* ===== v20: correção do corte em Engenharia de Software / 2º período =====
+   A etiqueta de data não pode vazar nem ficar cortada: coluna da timeline
+   mais larga, data quebrando em duas linhas se precisar, e fatos do hero
+   com min-width:0 para a terceira coluna nunca estourar. */
+.facts li{min-width:0}
+.facts time{white-space:normal;overflow-wrap:break-word;line-height:1.45;letter-spacing:.07em}
+.facts strong{overflow-wrap:break-word}
+.timeline p{grid-template-columns:138px minmax(0,1fr)}
+.timeline time{white-space:normal;overflow-wrap:break-word;line-height:1.5;min-width:0}
+.timeline p span{min-width:0}
+@media(max-width:760px){
+ .facts time{font-size:10px;letter-spacing:.04em;line-height:1.5}
+ .timeline p{grid-template-columns:96px minmax(0,1fr);gap:14px}
+ .timeline time{font-size:11px;letter-spacing:.03em}
+}
+@media(max-width:380px){
+ .facts{gap:10px}
+ .facts time{font-size:9.5px}
+ .facts strong{font-size:14px!important}
+ .timeline p{grid-template-columns:88px minmax(0,1fr);gap:12px}
+}
