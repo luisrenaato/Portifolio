@@ -1,19 +1,19 @@
 (function(){
 var PROJ=[
-{n:"Rookie Rocket",theme:"rookie",tag:"NASA Space Apps · 1º Goiânia",s:"Monte o foguete. Lance. Aprenda física jogando.",img:"assets/rookie-real.webp",
- p:"Jogo de astronomia criado no NASA Space Apps Goiânia: 1º lugar na cidade e Global Nominee na etapa internacional. Minha parte: desenvolvimento, integração, produto e design. 43h10 acordado no Hub.",
+{n:"Rookie Rocket",theme:"rookie",tag:"NASA Space Apps · 1º Goiânia",s:"Você é o estagiário: monte o satélite, caiba no orçamento, lance.",img:"assets/rookie-real.webp",
+ p:"Jogo educativo de missões espaciais: o jogador monta um satélite — câmera, painel solar, antena, órbita e foguete — dentro de um orçamento limitado para monitorar queimadas no Cerrado. Cada escolha tem consequência (peso pede foguete maior, instrumento pede energia) e o robô mentor explica exatamente por que a missão falhou. 1º lugar no NASA Space Apps Goiânia; agora estamos competindo na etapa global. Minha parte: desenvolvimento, integração, produto e design.",
  stack:["Jogo","Web","Produto","Design"],lk:[["Jogar a demo","https://annacdiniz-dev.github.io/Rookie-Rocket-demo/"]]},
-{n:"Grão a Grão",theme:"grao",tag:"Produto social",s:"Cada doação tem um destino. Nós conferimos.",img:"assets/grao-real.webp",
- p:"Transparência para doações de alimentos a orfanatos e lares de idosos. Fui a campo antes de desenhar: OVG, instituições e Ouvidoria. Minha parte: problema, proposta, funcionalidades, identidade e a mascote Dona Papuda, que eu desenhei.",
+{n:"Grão a Grão",theme:"grao",tag:"Produto social",s:"Doação registrada, validada e reconhecida — sem perder o rastro.",img:"assets/grao-real.webp",
+ p:"Plataforma que organiza a captação de doações de alimentos para creches, instituições de acolhimento e lares de idosos, com rastreabilidade: a entrega é registrada, a contribuição é validada, gera pontuação em Grão Verde e vira certificado Amigo da ONG. Fui a campo antes de desenhar — OVG, instituições e Ouvidoria. Minha parte: problema, proposta, funcionalidades, identidade e a Dona Papuda, que desenhei à mão.",
  stack:["Produto","UX/UI","Identidade visual"],lk:[["Abrir o site","https://luisrenaato.github.io/grao-a-grao/"],["GitHub","https://github.com/luisrenaato/grao-a-grao"]]},
-{n:"Synth — Libras",theme:"synth",tag:"Acessibilidade · visão computacional",s:"O alfabeto de Libras reconhecido pela câmera.",img:"assets/synth-camera.webp",
- p:"Reconhecimento do alfabeto de Libras pela câmera: 27 letras, 22 poses estáticas e 5 com movimento, em tempo real.",
+{n:"Synth — Libras",theme:"synth",tag:"Acessibilidade · visão computacional",s:"27 letras de Libras pela câmera — inclusive as com movimento.",img:"assets/synth-camera.webp",
+ p:"Reconhece o alfabeto manual de Libras em tempo real pelos 21 pontos da mão: 22 letras pela pose e 5 pelo movimento (Ç, H, J, K e Z), com a letra falada em voz alta. Tem modo treino que sorteia a letra e confere o sinal, e calibração pessoal: você grava amostras do seu sinal e o sistema aprende o seu jeito de sinalizar.",
  stack:["Visão computacional","MediaPipe","JavaScript"],lk:[["Abrir","https://luisrenaato.github.io/Synth/"],["GitHub","https://github.com/luisrenaato/Synth"]]},
-{n:"BoviTech",theme:"bovitech",tag:"Dados",s:"Do campo à decisão: pesquisa vira gráfico.",img:"assets/bovitech-real.webp",
- p:"Painel de dados de pesquisa acadêmica sobre bovinos, com dados reais: filtros, gráficos interativos, histograma, boxplot e estatística descritiva.",
+{n:"BoviTech",theme:"bovitech",tag:"Dados",s:"Formulário → planilha → painel: pesquisa bovina em gráfico.",img:"assets/bovitech-real.webp",
+ p:"Dashboard de uma pesquisa acadêmica sobre criação de bovinos: lê as respostas direto do Google Sheets e monta páginas de rebanho, alimentação, saúde e manejo, ambiente e estatística. Filtros globais por qualquer coluna, gráficos que trocam de tipo (barras, setores, pontos, linhas, ogiva) e laboratório estatístico com histograma, boxplot e tabela de frequência. A marca do boizinho eu desenhei à mão.",
  stack:["JavaScript","Chart.js","Estatística"],lk:[["Abrir a demo","https://luisrenaato.github.io/BoviTech/"],["GitHub","https://github.com/luisrenaato/BoviTech"]]},
 {n:"Covil Dev",theme:"covil",tag:"Produto próprio · estudo",s:"Estudar programação virou caçada.",img:"assets/covil-real.webp",
- p:"Plataforma de estudo de programação que construí e abri para outros: 151 tópicos, 604 exercícios, 302 flashcards e 41 desafios com código executável.",
+ p:"Trilha gratuita de programação em três blocos — base, faculdade e concurso: 151 tópicos em ordem de aprendizado, cada um com vídeo e material gratuito reconhecido, exercícios com gabarito, flashcards com repetição espaçada e 41 desafios de código com testes automáticos. O Caco, mascote que desenhei à mão, acompanha seu desempenho e recomenda o próximo passo.",
  stack:["JavaScript","Produto","Design","Educação"],lk:[["Abrir","https://luisrenaato.github.io/covil-dev/"],["GitHub","https://github.com/luisrenaato/covil-dev"]]}
 ];
 var $=function(i){return document.getElementById(i)};
