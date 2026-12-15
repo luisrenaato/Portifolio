@@ -1,76 +1,85 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Luis Renato — Engenharia de Software e IA</title>
-<meta name="description" content="Portfólio de Luis Renato: engenharia de software, dados e inteligência artificial.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div id="pre" aria-hidden="true"><canvas id="pc"></canvas></div>
-<div id="bar"></div><div id="cur"></div><div id="dot"></div>
-<nav aria-label="Seções"><a href="#inicio">Início</a><a href="#trajetoria">Trajetória</a><a href="#projetos">Projetos</a><a href="#competencias">Ferramentas</a><a href="#contato">Contato</a></nav>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Luis Renato® — Portfólio</title>
+<meta name="description" content="Luis Renato Silva Fernandes, Goiânia. Desenvolvimento, produto e design. 1º lugar NASA Space Apps Goiânia, software na Câmara de Goiânia.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="grain" aria-hidden="true"></div>
+<header class="top"><a class="logo" href="#inicio">LR<span>®</span></a>
+<nav aria-label="Seções"><a href="#trabalhos">Trabalhos</a><a href="#sobre">Sobre</a><a href="#pontos">Pontos fortes</a><a href="#contato">Contato</a></nav>
+<p class="mono hide">Goiânia, BR — <span id="clock">--:--</span></p></header>
 
-<header class="hero" id="inicio">
-<canvas id="net" aria-hidden="true"></canvas>
-<div class="wrap">
-<p class="m" style="margin:0 0 20px">Goiânia · Engenharia de Software · Dados · IA</p>
-<h1 class="name" id="nm" aria-label="Luis Renato"><span class="lt" data-s="Luis"></span><span class="lt" data-s="Renato"></span></h1>
-<p class="claim">Construo na interseção entre inteligência e imaginação.</p>
+<main id="inicio">
+<section class="hero">
+<p class="mono eyebrow">Olá, eu sou</p>
+<h1><span>LUIS</span><span class="outline">RENATO</span><span class="hero-sub">software · produto · design<span class="dot">.</span></span></h1>
+<div class="hero-row">
+<p class="intro">Construo software que resolve problema de gente de verdade. Entendo o problema, faço um piloto pequeno, testo com quem usa — e só amplio o que funcionou.</p>
+<ul class="facts">
+<li><strong>1º lugar</strong><span>NASA Space Apps Goiânia<br>Global Nominee</span></li>
+<li><strong>GSOF/DTIN</strong><span>Software na Câmara<br>de Goiânia</span></li>
+<li><strong>Eng. de Software</strong><span>Unifan · Goiânia</span></li>
+</ul></div>
+<div class="collage">
+<figure class="c1"><img src="assets/dona-papuda-1.webp" alt=""><figcaption>Grão a Grão — identidade e Dona Papuda desenhadas à mão</figcaption></figure>
+<figure class="c2 identity"><img src="assets/icone-bovitech.svg" alt=""><figcaption>BoviTech — identidade que desenhei à mão</figcaption></figure>
 </div>
-<div class="mq" aria-hidden="true"><div>Engenharia de Software<i>✦</i>Machine Learning<i>✦</i>Visualização de dados<i>✦</i>Design de produto<i>✦</i>Python<i>✦</i>JavaScript<i>✦</i>Engenharia de Software<i>✦</i>Machine Learning<i>✦</i>Visualização de dados<i>✦</i>Design de produto<i>✦</i>Python<i>✦</i>JavaScript<i>✦</i></div></div>
-</header>
+<a class="scroll mono" href="#trabalhos">Trabalhos selecionados ↓</a>
+</section>
 
-<section id="abordagem"><div class="wrap">
-<div class="hd"><span class="m">Abordagem</span><i></i></div>
-<div class="ab"><span class="m">Como eu trabalho</span>
-<p class="st" id="st">Investigo o problema antes de escrever a primeira linha. Depois transformo a ideia em algo que alguém realmente usa.</p></div>
+<div class="marquee" aria-hidden="true"><div>DESENVOLVIMENTO ✦ PRODUTO ✦ DESIGN ✦ DADOS ✦ ACESSIBILIDADE ✦ DESENVOLVIMENTO ✦ PRODUTO ✦ DESIGN ✦ DADOS ✦ ACESSIBILIDADE ✦&nbsp;</div></div>
+
+<section id="trabalhos" class="works rv">
+<div class="sec-head"><p class="mono">01 — Trabalhos selecionados</p><p class="mono hide">Toque para abrir</p></div>
+<div id="list"></div>
+</section>
+
+<section id="sobre" class="about rv">
+<div class="sec-head"><p class="mono">02 — Sobre</p></div>
+<p class="big">Sou dev de <em>produto</em>: ligo código, design e pessoas. Meu diferencial não é só programar — é entender o problema certo antes de construir a solução.</p>
+<div class="about-grid">
+<div><h3>Trajetória</h3>
+<p><strong>Câmara de Goiânia — GSOF/DTIN.</strong> Comecei como Jovem Aprendiz no suporte; hoje, estágio na Gerência de Software: SUAP, documentação, manual de comunicação institucional e a página dos 37 vereadores.</p>
+<p><strong>NASA Space Apps.</strong> 1º lugar em Goiânia com o Rookie Rocket e Global Nominee. 43h10 acordado no Hub construindo, integrando e apresentando.</p>
+<p><strong>Engenharia de Software — Unifan.</strong> Formação em andamento, sempre com projeto aplicado fora da sala.</p></div>
+<div><h3>Como trabalho</h3>
+<ol class="steps"><li><span>01</span>Diagnóstico com quem vive o problema</li>
+<li><span>02</span>Piloto pequeno e testável</li>
+<li><span>03</span>Teste com usuário real</li>
+<li><span>04</span>Amplio só o que funcionou</li></ol></div>
 </div></section>
 
-<section id="trajetoria"><div class="wrap">
-<div class="hd"><span class="m">Percurso</span><i></i></div>
-<h2 class="lt" data-s="Trajetória"></h2>
-<div class="tl" id="tl"><i></i>
-<div class="ev"><h3>Jovem Aprendiz</h3><p>Suporte de TI nível 1 na Câmara Municipal de Goiânia. Aprendi a lidar com o público e como computadores e impressoras funcionam por dentro.</p></div>
-<div class="ev"><h3>Estagiário, Gerência de Software</h3><p>Suporte nos níveis 1, 2 e 3, HTML dentro do SUAP e participação no desenvolvimento da implementação do Portal Modelo. Também escrevi o Manual de Redes Sociais da GSOF.</p></div>
-<div class="ev"><h3>Engenharia de Software</h3><p>UNIFAN, desde 2026. Aqui conecto programação, dados e inteligência artificial.</p></div>
-<div class="ev"><h3>Hackathon — NASA Space Apps</h3><p>NASA Space Apps Challenge Goiânia: em 48 horas, criei com minha equipe o Rookie Rocket, um jogo de montar e lançar foguetes para aprender física espacial.</p></div>
-<div class="ev"><h3>Cursos</h3><p>No-code Machine Learning and Generative AI on AWS. AWS Cloud Economics for Startups. Python Programming Language. Ethics in the Age of AI.</p></div>
-<div class="ev"><h3>Olimpíadas</h3><p>OBGP, ouro. ONC, prata. ONANO 2025, bronze. Matemática sem Fronteiras, bronze nas etapas regional e estadual.</p></div>
-</div></div></section>
+<section id="pontos" class="strengths rv">
+<div class="sec-head"><p class="mono">03 — Pontos fortes</p></div>
+<div class="grid">
+<article><p class="mono">A</p><h3>Desenvolvimento</h3><p>Web, 3D com Three.js, dados e visualização. Entrego funcionando e publicado — não só protótipo bonito.</p></article>
+<article><p class="mono">B</p><h3>Produto</h3><p>Pesquisa, escopo e prioridade. Já validei ideia com 100+ pessoas antes de fechar o que construir.</p></article>
+<article><p class="mono">C</p><h3>Design</h3><p>Identidade desenhada à mão: a Dona Papuda do Grão a Grão e a marca do BoviTech nasceram no meu traço.</p></article>
+<article><p class="mono">D</p><h3>Articulação</h3><p>Converso com instituição, usuário e equipe. Networking e apresentação fazem parte do meu trabalho, não são extra.</p></article>
+</div>
+<p class="tools mono">HTML · CSS · JavaScript · Three.js · Chart.js · MediaPipe · Python · Java · Git · SUAP · UX/UI · Identidade visual</p>
+</section>
 
-<section id="projetos"><div class="wrap">
-<div class="hd"><span class="m">Trabalhos</span><i></i></div>
-<h2 class="lt" data-s="Projetos"></h2>
-<p class="m" style="margin:-20px 0 18px">Deslize e toque em um projeto para abrir.</p>
-<div class="track" id="trk"></div>
-</div></section>
-
-<section id="competencias"><div class="wrap">
-<div class="hd"><span class="m">Stack</span><i></i></div>
-<h2 class="lt" data-s="Ferramentas"></h2>
-<div class="sk">
-<div><h4>Prática</h4><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Chart.js</span><span>Three.js</span><span>MediaPipe</span><span>Git</span><span>GitHub Pages</span><span>SUAP</span></div>
-<div><h4>Dados</h4><span>Google Sheets</span><span>Estatística descritiva</span><span>Visualização de dados</span></div>
-<div><h4>Em estudo</h4><span>Python</span><span>Machine Learning</span><span>Deep Learning</span><span>Visão computacional</span><span>Java</span><span>C</span><span>Prolog</span></div>
-<div><h4>Produto e design</h4><span>UX/UI</span><span>Identidade visual</span><span>Ilustração de personagem</span></div>
-</div></div></section>
-
-<footer id="contato"><div class="fx"><i></i><i></i></div><div class="wrap">
-<div class="hd"><span class="m">Contato</span><i></i></div>
-<h2 class="lt" data-s="Vamos conversar."></h2>
-<button class="ct rv" id="cp" type="button" data-e="luisrenaatodev@gmail.com">luisrenaatodev@gmail.com</button>
-<p class="m" id="cm" aria-live="polite" style="margin-top:14px">Toque para copiar o e-mail</p>
-<div class="lks rv"><a href="https://github.com/luisrenaato">GitHub</a><a href="https://linkedin.com/in/luis-renato-silva-fernandes-188299427">LinkedIn</a><a href="mailto:luisrenaatodev@gmail.com">Enviar e-mail</a></div>
-</div></footer>
-
-<dialog id="dlg" aria-label="Projeto"><button class="x" type="button" id="dx">Fechar</button><div class="dw" id="dc"></div></dialog>
-<dialog id="img" style="max-width:100vw;background:#000;display:none"></dialog>
-
+<footer id="contato" class="rv">
+<div class="sec-head"><p class="mono">04 — Contato</p></div>
+<div class="contact-grid">
+<div class="contact-copy">
+<h2>VAMOS<br><span class="outline">CONVERSAR</span><span class="dot">?</span></h2>
+<button class="mail" id="cp" type="button" data-e="luisrenaatodev@gmail.com">luisrenaatodev@gmail.com</button>
+<p class="mono" id="cm" aria-live="polite">Toque para copiar</p>
+<div class="links"><a href="https://github.com/luisrenaato" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/luis-renato-silva-fernandes-188299427" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/luisrenaatodev/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="mailto:luisrenaatodev@gmail.com">E-mail ↗</a></div>
+</div>
+<figure class="portrait" id="scratch" aria-label="Foto de Luis Renato. Passe o mouse ou o dedo sobre a foto para revelar a pixel art só no círculo.">
+<img class="pixel" src="assets/luis-pixel.webp" alt="Pixel art de Luis Renato na mesma pose da foto, de camisa social e gravata">
+<img class="photo" src="assets/luis-foto.webp" alt="Luis Renato de camisa social e gravata">
+<span class="lens" aria-hidden="true"></span>
+<figcaption>Luis Renato ✦ passe o mouse / dedo</figcaption></figure>
+</div>
+<p class="mono foot">© 2026 Luis Renato — Goiânia, Brasil</p>
+</footer>
+</main>
+<dialog id="dlg" aria-label="Projeto"><button class="x" type="button" id="dx">Fechar ✕</button><div id="dc"></div></dialog>
 <script src="script.js"></script>
-</body>
-</html>
+</body></html>
