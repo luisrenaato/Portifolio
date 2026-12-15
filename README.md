@@ -20,9 +20,9 @@ Construo software que resolve problema de gente de verdade: entendo o problema, 
 
 Sou o Luis Renato, de Goiânia. Estudo Engenharia de Software na Unifan e trabalho com software na GSOF/DTIN da Câmara de Goiânia. Meu diferencial é ligar código, design e pessoas: diagnóstico antes de sair codando, identidade visual desenhada à mão e projeto pensado para quem vai usar.
 
-- 1º lugar no NASA Space Apps Goiânia (nov/2026) — Global Nominee, competindo na etapa global
-- Estágio em software na Câmara de Goiânia (GSOF/DTIN), desde out/2026
-- Engenharia de Software — Unifan, 2º período · Goiânia
+- **nov/2026** — 1º lugar no NASA Space Apps Goiânia, Global Nominee, competindo na etapa global
+- **out/2026 →** — estágio em software na Câmara de Goiânia (GSOF/DTIN); antes, Jovem Aprendiz fev–set/2026
+- **2026 · 2º período** — Engenharia de Software, Unifan · Goiânia
 
 ## 🖼️ O site
 
