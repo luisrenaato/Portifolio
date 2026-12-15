@@ -464,3 +464,107 @@ main{max-width:1680px;width:100%;margin:0 auto;padding:0 var(--pad)}
  .facts strong{font-size:14px!important}
  .timeline p{grid-template-columns:88px minmax(0,1fr);gap:12px}
 }
+
+/* ===== v21: arquitetura mobile de verdade — hero numa tela só =====
+   Luis: no celular estava bugado (menu vazando, hero com ~1070px, colagem
+   cortada). Agora, de 320 a 430px, o hero inteiro cabe numa tela só:
+   menu, nome, intro, fatos/datas lado a lado e Grão + BoviTech, sem corte. */
+html,body{overflow-x:clip;max-width:100%}
+img{max-width:100%}
+@media(max-width:760px){
+ /* menu cabe na largura: logo + pílula, nada vaza pela direita */
+ .top{width:100%;padding:10px 14px;gap:10px}
+ .logo{font-size:22px;flex:0 0 auto}
+ .top nav{flex:0 1 auto;min-width:0;max-width:none;overflow:visible}
+ .top nav a{padding:8px 10px;font-size:12px}
+ /* hero = uma tela só */
+ .hero{min-height:100svh;padding:72px 0 16px;justify-content:flex-start}
+ .eyebrow{font-size:11px;margin:0}
+ h1{font-size:clamp(52px,16.5vw,72px);line-height:.92;margin:8px 0 18px}
+ .hero-sub{font-size:clamp(18px,5.4vw,22px)!important;margin-top:10px}
+ .hero-row{gap:14px;padding-top:16px}
+ .intro{font-size:16.5px;line-height:1.45;max-width:none}
+ /* fatos/datas: 3 lado a lado, compactos, sem corte */
+ .facts{gap:10px}
+ .facts li{padding-top:10px;min-width:0}
+ .facts time{font-size:9.5px;letter-spacing:.02em;line-height:1.4;margin-bottom:5px}
+ .facts strong{font-size:14.5px!important;line-height:1.2}
+ .facts span{font-size:11.5px!important;line-height:1.35;margin-top:4px}
+ /* Grão + BoviTech largura toda, altura que cabe na tela */
+ .collage{gap:10px;margin-top:16px}
+ .collage .c1,.collage .c2{height:clamp(138px,21svh,180px)!important}
+ .collage .c1 img{padding:6px 8px 34px}
+ .collage .identity img{width:62%;height:56%}
+ .collage figcaption{font-size:9.5px;padding:6px 8px;left:8px;right:8px;bottom:8px;border-radius:9px}
+ .scroll{margin-top:14px;font-size:11px}
+ /* resto da página no celular, sem estourar */
+ section,footer{padding:56px 0}
+ .work{padding:22px 2px}
+ .work h3{font-size:clamp(29px,8.6vw,40px)}
+ .work p{font-size:15px}
+ .big{font-size:29px;margin-bottom:36px}
+ .timeline p{grid-template-columns:84px minmax(0,1fr);gap:12px}
+ .grid article{aspect-ratio:auto;min-height:150px}
+ footer h2{font-size:11.6vw}
+ .mail{font-size:15.5px;padding:16px 10px}
+}
+/* telas baixas (ex.: 320x568, 360x640): comprime pra continuar numa tela só */
+@media(max-width:760px) and (max-height:720px){
+ .hero{padding-top:64px}
+ h1{font-size:clamp(46px,15vw,60px);margin-bottom:14px}
+ .hero-sub{font-size:17px!important;margin-top:8px}
+ .hero-row{gap:11px;padding-top:13px}
+ .intro{font-size:15px;line-height:1.42}
+ .facts time{font-size:9px}
+ .facts strong{font-size:13.5px!important}
+ .facts span{font-size:10.5px!important}
+ .collage{margin-top:13px}
+ .collage .c1,.collage .c2{height:clamp(104px,19svh,140px)!important}
+ .scroll{margin-top:11px}
+}
+@media(max-width:360px){
+ .top nav a{padding:8px 8px;font-size:11.5px}
+ .facts{gap:8px}
+ .links a{font-size:13.5px}
+}
+
+/* v21b: colagem cresce pra preencher a tela; telas bem baixas comprimem mais */
+@media(max-width:760px){
+ .collage{flex:1 1 auto;min-height:150px}
+ .collage .c1,.collage .c2{height:auto!important;min-height:150px}
+}
+@media(max-width:760px) and (max-height:720px){
+ .collage{min-height:108px}
+ .collage .c1,.collage .c2{min-height:108px}
+}
+@media(max-width:760px) and (max-height:620px){
+ .hero{padding-top:58px;padding-bottom:12px}
+ h1{font-size:44px;margin-bottom:11px}
+ .hero-sub{font-size:16px!important}
+ .intro{font-size:14.5px;line-height:1.4}
+ .facts time{font-size:8.5px;letter-spacing:0;white-space:nowrap}
+ .facts span{font-size:10px!important}
+ .collage{min-height:92px;margin-top:11px}
+ .collage .c1,.collage .c2{min-height:92px}
+ .collage figcaption{font-size:9px;padding:5px 7px}
+ .scroll{margin-top:9px}
+}
+
+/* v21c: colagem flexível sem estourar (base 0, cresce só no espaço livre) */
+@media(max-width:760px){
+ .collage{flex:1 1 0;min-height:118px}
+ .collage .c1,.collage .c2{min-height:0}
+}
+@media(max-width:760px) and (max-height:720px){.collage{min-height:96px}}
+@media(max-width:760px) and (max-height:620px){.collage{min-height:84px}}
+
+/* v21d: quadradinhos iguais no celular + legenda contida em tela baixa */
+@media(max-width:760px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid article{min-width:0}
+ .grid h3{font-size:18px;overflow-wrap:break-word}
+}
+@media(max-width:760px) and (max-height:620px){
+ .collage figcaption{font-size:8.5px;line-height:1.25}
+ .collage .c1 img{padding-bottom:26px}
+}
