@@ -9,7 +9,6 @@
 Construo software que resolve problema de gente de verdade: entendo o problema, faço um piloto pequeno, testo com quem usa — e só amplio o que funcionou.
 
 [![Site no ar](https://img.shields.io/badge/Site_no_ar-luisrenaato.github.io%2FPortifolio-38bdf8?style=for-the-badge)](https://luisrenaato.github.io/Portifolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-luisrenaato-181717?style=for-the-badge&logo=github)](https://github.com/luisrenaato)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis_Renato-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/luis-renato-silva-fernandes-188299427)
 [![Instagram](https://img.shields.io/badge/Instagram-%40luisrenaatodev-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/luisrenaatodev/)
 
@@ -21,9 +20,9 @@ Construo software que resolve problema de gente de verdade: entendo o problema, 
 
 Sou o Luis Renato, de Goiânia. Estudo Engenharia de Software na Unifan e trabalho com software na GSOF/DTIN da Câmara de Goiânia. Meu diferencial é ligar código, design e pessoas: diagnóstico antes de sair codando, identidade visual desenhada à mão e projeto pensado para quem vai usar.
 
-- 1º lugar no NASA Space Apps Goiânia — Global Nominee, competindo na etapa global
-- Software na Câmara de Goiânia (GSOF/DTIN)
-- Engenharia de Software — Unifan · Goiânia
+- 1º lugar no NASA Space Apps Goiânia (nov/2026) — Global Nominee, competindo na etapa global
+- Estágio em software na Câmara de Goiânia (GSOF/DTIN), desde out/2026
+- Engenharia de Software — Unifan, 2º período · Goiânia
 
 ## 🖼️ O site
 
@@ -62,7 +61,6 @@ python3 -m http.server 8000
 ## 📬 Contato
 
 - E-mail: [luisrenaatodev@gmail.com](mailto:luisrenaatodev@gmail.com)
-- GitHub: [@luisrenaato](https://github.com/luisrenaato)
 - LinkedIn: [Luis Renato Silva Fernandes](https://linkedin.com/in/luis-renato-silva-fernandes-188299427)
 - Instagram: [@luisrenaatodev](https://www.instagram.com/luisrenaatodev/)
 
