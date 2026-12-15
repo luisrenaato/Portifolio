@@ -291,3 +291,28 @@ footer h2{font-size:clamp(56px,8.2vw,118px);margin-bottom:44px}
  .contact-grid{gap:14px 12px}
  .links a{padding:12px 6px;font-size:15px}
 }
+
+/* ===== v13: links com respiro maior, alinhados à foto ===== */
+/* desktop/notebook: 4 links espalhados na largura da coluna do texto,
+   respiro maior entre eles, última pílula alinhada à direita (antes da foto) */
+.links{gap:18px;justify-content:space-between}
+.links a{flex:1 1 auto;text-align:center;padding:14px 18px;line-height:1.25;white-space:nowrap}
+a.mail{display:inline-block;text-decoration:none;text-align:center}
+@media(max-width:1100px) and (min-width:821px){
+ .links{gap:14px}
+ .links a{flex:1 1 42%;padding:13px 10px}
+}
+/* celular: coluna de links ocupa exatamente a altura da foto —
+   topo do GitHub = topo da foto, base do E-mail = base da foto,
+   com espaçamento maior entre as pílulas */
+@media(max-width:820px){
+ .links{align-self:stretch;justify-content:space-between;gap:18px;margin:0}
+ .links a{flex:1 1 0;display:flex;align-items:center;justify-content:center;
+  padding:10px 8px;line-height:1.2;white-space:nowrap}
+ a.mail{display:block}
+}
+@media(max-width:360px){
+ .links{gap:12px}
+ .links a{padding:8px 4px;font-size:14px}
+}
+@media(min-width:821px){.links{margin:22px 0 0}}

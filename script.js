@@ -34,7 +34,6 @@ PROJ.forEach(function(p,i){
 });
 $('dx').onclick=function(){dlg.close()};
 dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
-$('cp').onclick=function(){var e=this.dataset.e,m=$('cm');(navigator.clipboard?navigator.clipboard.writeText(e):Promise.reject()).then(function(){m.textContent='Copiado.'},function(){m.textContent='Copie manualmente: '+e})};
 })();
 /* v5 reveal cinematográfico */
 (function(){var els=document.querySelectorAll('.rv');
