@@ -316,3 +316,26 @@ a.mail{display:inline-block;text-decoration:none;text-align:center}
  .links a{padding:8px 4px;font-size:14px}
 }
 @media(min-width:821px){.links{margin:22px 0 0}}
+
+/* ===== v14: identidade visual de cada projeto no clique + pontos fortes em quadradinhos ===== */
+dialog{--dacc:#38bdf8}
+dialog .tag,dialog .lk{color:var(--dacc)}
+dialog .x{background:var(--dacc)}
+#dc .shot{margin:10px 0 26px}
+#dc .shot img{width:100%;max-height:420px;object-fit:cover;object-position:50% 0;border-radius:14px;margin:0;background:#111}
+#dc .shot figcaption{font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-top:10px}
+.dlg-rookie{--dacc:#e63946;background:linear-gradient(180deg,#0b1e3a 0,#0e141b 340px)}
+.dlg-grao{--dacc:#8fd0a8;background:linear-gradient(180deg,#14301f 0,#0e141b 340px)}
+.dlg-synth{--dacc:#4f7cff;background:linear-gradient(180deg,#0d1230 0,#0e141b 340px)}
+.dlg-bovitech{--dacc:#b7d977;background:linear-gradient(180deg,#0c2b20 0,#0e141b 340px)}
+.dlg-covil{--dacc:#ff4d5e;background:linear-gradient(180deg,#2b0a10 0,#12060a 340px)}
+.dlg-covil #dc h3{letter-spacing:.02em}
+/* pontos fortes: quadradinhos como antes */
+.grid{grid-template-columns:repeat(4,1fr);gap:16px;border:0}
+.grid article{aspect-ratio:1/1;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.grid article .mono{font-size:15px}
+.grid h3{margin:auto 0 12px}
+@media(max-width:1024px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.grid article{padding:18px;border-radius:14px}.grid h3{font-size:19px}.grid p{font-size:14.5px;line-height:1.5}}
+@media(max-width:380px){.grid article{padding:14px}.grid h3{font-size:17px}.grid p{font-size:13.5px}}
+dialog #dc .tag,dialog #dc .lk{color:var(--dacc)}

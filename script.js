@@ -1,21 +1,18 @@
 (function(){
 var PROJ=[
-{n:"Rookie Rocket",tag:"NASA Space Apps · 1º Goiânia",s:"Monte o foguete. Lance. Aprenda física jogando.",img:"assets/icone-rocket.svg",
+{n:"Rookie Rocket",theme:"rookie",tag:"NASA Space Apps · 1º Goiânia",s:"Monte o foguete. Lance. Aprenda física jogando.",img:"assets/rookie-real.webp",
  p:"Jogo de astronomia criado no NASA Space Apps Goiânia: 1º lugar na cidade e Global Nominee na etapa internacional. Minha parte: desenvolvimento, integração, produto e design. 43h10 acordado no Hub.",
  stack:["Jogo","Web","Produto","Design"],lk:[["Jogar a demo","https://annacdiniz-dev.github.io/Rookie-Rocket-demo/"]]},
-{n:"Grão a Grão",tag:"Produto social",s:"Cada doação tem um destino. Nós conferimos.",img:"assets/dona-papuda-1.webp",
+{n:"Grão a Grão",theme:"grao",tag:"Produto social",s:"Cada doação tem um destino. Nós conferimos.",img:"assets/grao-real.webp",
  p:"Transparência para doações de alimentos a orfanatos e lares de idosos. Fui a campo antes de desenhar: OVG, instituições e Ouvidoria. Minha parte: problema, proposta, funcionalidades, identidade e a mascote Dona Papuda, que eu desenhei.",
  stack:["Produto","UX/UI","Identidade visual"],lk:[["Abrir o site","https://luisrenaato.github.io/grao-a-grao/"],["GitHub","https://github.com/luisrenaato/grao-a-grao"]]},
-{n:"LocalizaAI",tag:"Produto · Goiânia",s:"O que está rolando na cidade, num mapa vivo.",img:"",
- p:"App para descobrir eventos em Goiânia com mapa ao vivo e filtro por data. Coordeno produto, arquitetura e prioridades; MVP funcional em piloto. Validação com 100+ pessoas.",
- stack:["Produto","Arquitetura","MVP","Pesquisa"],lk:[["ailocaliza.com.br","https://ailocaliza.com.br"]]},
-{n:"Synth — Libras",tag:"Acessibilidade · visão computacional",s:"O alfabeto de Libras reconhecido pela câmera.",img:"assets/synth-tela.webp",
+{n:"Synth — Libras",theme:"synth",tag:"Acessibilidade · visão computacional",s:"O alfabeto de Libras reconhecido pela câmera.",img:"assets/synth-real.webp",
  p:"Reconhecimento do alfabeto de Libras pela câmera: 27 letras, 22 poses estáticas e 5 com movimento, em tempo real.",
  stack:["Visão computacional","MediaPipe","JavaScript"],lk:[["Abrir","https://luisrenaato.github.io/Synth/"],["GitHub","https://github.com/luisrenaato/Synth"]]},
-{n:"BoviTech",tag:"Dados",s:"Do campo à decisão: pesquisa vira gráfico.",img:"assets/icone-bovitech.svg",
+{n:"BoviTech",theme:"bovitech",tag:"Dados",s:"Do campo à decisão: pesquisa vira gráfico.",img:"assets/bovitech-real.webp",
  p:"Painel de dados de pesquisa acadêmica sobre bovinos, com dados reais: filtros, gráficos interativos, histograma, boxplot e estatística descritiva.",
  stack:["JavaScript","Chart.js","Estatística"],lk:[["Abrir a demo","https://luisrenaato.github.io/BoviTech/"],["GitHub","https://github.com/luisrenaato/BoviTech"]]},
-{n:"Covil Dev",tag:"Produto próprio · estudo",s:"Estudar programação virou caçada.",img:"",
+{n:"Covil Dev",theme:"covil",tag:"Produto próprio · estudo",s:"Estudar programação virou caçada.",img:"assets/covil-real.webp",
  p:"Plataforma de estudo de programação que construí e abri para outros: 151 tópicos, 604 exercícios, 302 flashcards e 41 desafios com código executável.",
  stack:["JavaScript","Produto","Design","Educação"],lk:[["Abrir","https://luisrenaato.github.io/covil-dev/"],["GitHub","https://github.com/luisrenaato/covil-dev"]]}
 ];
@@ -27,7 +24,7 @@ PROJ.forEach(function(p,i){
  var b=document.createElement('button');b.className='work';b.type='button';
  b.innerHTML='<span class="num">0'+(i+1)+'</span><span><span class="tag">'+p.tag+'</span><h3>'+p.n+'</h3><p>'+p.s+'</p></span><span class="arrow">↗</span>';
  b.onclick=function(){
-  dc.innerHTML='<p class="tag">'+p.tag+'</p><h3>'+p.n+'</h3>'+(p.img?'<img src="'+p.img+'" alt="">':'')+'<p>'+p.p+'</p><p style="margin-top:22px">'+p.stack.map(function(s){return '<span class="pill">'+s+'</span>'}).join('')+'</p>'+p.lk.map(function(l){return '<a class="lk" href="'+l[1]+'">'+l[0]+' ↗</a>'}).join('');
+  dlg.className='dlg-'+p.theme;dc.innerHTML='<p class="tag">'+p.tag+'</p><h3>'+p.n+'</h3>'+(p.img?'<figure class="shot"><img src="'+p.img+'" alt="Foto real do projeto '+p.n+'"><figcaption>Foto real do projeto</figcaption></figure>':'')+'<p>'+p.p+'</p><p style="margin-top:22px">'+p.stack.map(function(s){return '<span class="pill">'+s+'</span>'}).join('')+'</p>'+p.lk.map(function(l){return '<a class="lk" href="'+l[1]+'">'+l[0]+' ↗</a>'}).join('');
   dlg.showModal();dlg.scrollTop=0;
  };
  list.appendChild(b);
