@@ -17,14 +17,14 @@ var PROJ=[
  stack:["JavaScript","Produto","Design","Educação"],lk:[["Abrir","https://luisrenaato.github.io/covil-dev/"],["GitHub","https://github.com/luisrenaato/covil-dev"]]}
 ];
 var $=function(i){return document.getElementById(i)};
-function tick(){var d=new Date();$('clock').textContent=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+function tick(){$('clock').textContent=new Intl.DateTimeFormat('pt-BR',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'America/Sao_Paulo'}).format(new Date())}
 tick();setInterval(tick,30000);
 var list=$('list'),dlg=$('dlg'),dc=$('dc');
 PROJ.forEach(function(p,i){
  var b=document.createElement('button');b.className='work';b.type='button';
- b.innerHTML='<span class="num">0'+(i+1)+'</span><span><span class="tag">'+p.tag+'</span><h3>'+p.n+'</h3><p>'+p.s+'</p></span><span class="arrow">↗</span>';
+ b.innerHTML='<span class="num">0'+(i+1)+'</span><span><span class="tag">'+p.tag+'</span><h3>'+p.n+'</h3><p>'+p.s+'</p></span><span class="arrow" aria-hidden="true">↗</span>';
  b.onclick=function(){
-  dlg.className='dlg-'+p.theme;dc.innerHTML='<p class="tag">'+p.tag+'</p><h3>'+p.n+'</h3>'+(p.img?'<figure class="shot"><img src="'+p.img+'" alt="Foto real do projeto '+p.n+'"><figcaption>Foto real do projeto</figcaption></figure>':'')+'<p>'+p.p+'</p><p style="margin-top:22px">'+p.stack.map(function(s){return '<span class="pill">'+s+'</span>'}).join('')+'</p>'+p.lk.map(function(l){return '<a class="lk" href="'+l[1]+'">'+l[0]+' ↗</a>'}).join('');
+  dlg.className='dlg-'+p.theme;dlg.setAttribute('aria-label',p.n);dc.innerHTML='<p class="tag">'+p.tag+'</p><h3>'+p.n+'</h3>'+(p.img?'<figure class="shot"><img src="'+p.img+'" alt="Foto real do projeto '+p.n+'"><figcaption>Foto real do projeto</figcaption></figure>':'')+'<p>'+p.p+'</p><p style="margin-top:22px">'+p.stack.map(function(s){return '<span class="pill">'+s+'</span>'}).join('')+'</p>'+p.lk.map(function(l){return '<a class="lk" target="_blank" rel="noopener noreferrer" href="'+l[1]+'">'+l[0]+' ↗</a>'}).join('');
   dlg.showModal();dlg.scrollTop=0;
  };
  list.appendChild(b);
