@@ -58,6 +58,32 @@ python3 -m http.server 8000
 # depois abra http://localhost:8000
 ```
 
+## 🧭 Como ler em 1 minuto
+
+1. **Hero** — quem é o Luis e o que ele constrói, sem rodeio.
+2. **Trabalhos** — clique num projeto: abre a foto real dele, com a identidade do próprio projeto, a stack e os links.
+3. **Sobre e pontos fortes** — trajetória e o que ele entrega: código, produto e design juntos.
+4. **Contato** — passe o mouse ou o dedo sobre a foto para revelar a pixel art no círculo; e-mail e redes logo abaixo.
+
+## 🗂️ Estrutura do repositório
+
+| Caminho | O que é |
+|---|---|
+| `index.html` | Página única: hero, trabalhos, sobre, pontos fortes e contato |
+| `style.css` | Identidade azul, layout flexível e transições |
+| `script.js` | Dados dos projetos, diálogo de cada trabalho e o efeito da foto |
+| `assets/` | Fotos reais dos projetos, ícones desenhados e imagens deste README |
+
+## ♿ Acessibilidade e flexibilidade
+
+- Navegação com `aria-label`, elementos decorativos marcados com `aria-hidden` e textos alternativos nas fotos.
+- `prefers-reduced-motion` respeitado: marquee, hero e revelações param para quem prefere menos movimento.
+- Layout pensado para celular, tablet e computador, sem depender de build nem de framework.
+
+## 📌 Limites honestos
+
+Site estático de apresentação: os projetos vivem nos repositórios e sites próprios, linkados a partir daqui. As fotos são dos projetos reais, não mockups.
+
 ## 📬 Contato
 
 - E-mail: [luisrenaatodev@gmail.com](mailto:luisrenaatodev@gmail.com)
