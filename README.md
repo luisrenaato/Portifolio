@@ -99,6 +99,8 @@ Site estático de apresentação: os projetos vivem nos repositórios e sites pr
 - **As revelações ao rolar travam em navegador antigo?** Não: elas usam `IntersectionObserver` (dispara com 12% do bloco visível) e, sem esse suporte, o conteúdo já aparece direto, sem depender da animação.
 - **O efeito da foto atrapalha rolar a página no celular?** Não: a foto usa eventos de ponteiro (`pointermove`/`pointerdown`) com `touch-action: pan-y`, então o dedo revela a pixel art e a rolagem vertical continua livre.
 
+- **O leitor de tela lê o grão e a faixa rolante?** Não: os dois são decorativos e marcados com `aria-hidden="true"`, então o leitor de tela vai direto ao conteúdo. A foto e a pixel art têm texto alternativo próprio, e a figura avisa que passar o mouse ou o dedo revela a pixel art só no círculo.
+
 ## 📬 Contato
 
 - E-mail: [luisrenaatodev@gmail.com](mailto:luisrenaatodev@gmail.com)
