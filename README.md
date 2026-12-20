@@ -105,6 +105,8 @@ Site estático de apresentação: os projetos vivem nos repositórios e sites pr
 
 - **Os links externos abrem em outra guia com segurança?** Sim: LinkedIn e Instagram usam `target="_blank"` com `rel="noopener noreferrer"` no `index.html`, então abrem em guia nova sem dar à página de destino acesso à guia do portfólio; o e-mail é `mailto:` e abre o aplicativo de e-mail de quem visita.
 
+- **Como a aba e a busca identificam o site?** A página é `pt-BR`, com título "Luis Renato® — Portfólio" e `meta description` própria (nome completo, Goiânia, desenvolvimento/produto/design, 1º lugar no NASA Space Apps Goiânia e software na Câmara). Ainda não há `theme-color`, Open Graph nem favicon declarado, então a prévia ao compartilhar usa título e descrição, sem imagem nem cor de barra.
+
 ## 📬 Contato
 
 - E-mail: [luisrenaatodev@gmail.com](mailto:luisrenaatodev@gmail.com)
