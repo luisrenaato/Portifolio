@@ -103,6 +103,8 @@ Site estático de apresentação: os projetos vivem nos repositórios e sites pr
 
 - **Ao abrir outro projeto, ele começa do topo?** Sim: o diálogo zera a rolagem ao abrir (`dlg.scrollTop=0` em `script.js`), então cada trabalho abre pelo começo, e o fundo atrás do painel escurece (`dialog::backdrop` com preto a 78% em `style.css`) para destacar a foto e os links.
 
+- **Os links externos abrem em outra guia com segurança?** Sim: LinkedIn e Instagram usam `target="_blank"` com `rel="noopener noreferrer"` no `index.html`, então abrem em guia nova sem dar à página de destino acesso à guia do portfólio; o e-mail é `mailto:` e abre o aplicativo de e-mail de quem visita.
+
 ## 📬 Contato
 
 - E-mail: [luisrenaatodev@gmail.com](mailto:luisrenaatodev@gmail.com)
