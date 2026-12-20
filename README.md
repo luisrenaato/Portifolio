@@ -94,6 +94,8 @@ Site estático de apresentação: os projetos vivem nos repositórios e sites pr
 - **Como fecho um projeto aberto?** Pelo botão "Fechar ✕", clicando fora do painel ou com a tecla Esc — o painel é um `<dialog>` nativo aberto com `showModal()`.
 - **Dá para navegar só pelo teclado?** Sim: links e botões mostram contorno visível ao receber foco (`:focus-visible`), e as seções têm navegação rotulada.
 - **O site coleta dados de quem visita?** Não há coleta no código próprio: sem analytics, sem `fetch` e sem `localStorage` — é só apresentação, e o contato acontece pelos links de e-mail e redes.
+- **Precisa de internet para abrir?** O site em si, não: abrir o `index.html` local já funciona. Só as fontes (Archivo, Inter e IBM Plex Mono, via Google Fonts) vêm da rede — sem internet, o navegador usa as fontes de reserva declaradas no CSS (`sans-serif`, `system-ui` e `monospace`) e o conteúdo continua legível.
+- **Dá para mandar alguém direto para uma seção?** Sim: cada seção tem âncora própria — `#inicio`, `#sobre`, `#trabalhos`, `#pontos` e `#contato` — então o link com a âncora abre o site já na parte certa.
 
 ## 📬 Contato
 
