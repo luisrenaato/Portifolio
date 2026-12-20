@@ -107,6 +107,8 @@ Site estático de apresentação: os projetos vivem nos repositórios e sites pr
 
 - **Como a aba e a busca identificam o site?** A página é `pt-BR`, com título "Luis Renato® — Portfólio" e `meta description` própria (nome completo, Goiânia, desenvolvimento/produto/design, 1º lugar no NASA Space Apps Goiânia e software na Câmara). Ainda não há `theme-color`, Open Graph nem favicon declarado, então a prévia ao compartilhar usa título e descrição, sem imagem nem cor de barra.
 
+- **O relógio no topo é a hora de Goiânia?** Não: ele mostra a hora local de quem visita (`new Date()` em `script.js`, atualizado a cada 30 segundos ao lado de "Goiânia, BR"). No celular esse bloco some (`.hide` em telas até 700px em `style.css`) para o menu caber sem apertar.
+
 ## 📬 Contato
 
 - E-mail: [luisrenaatodev@gmail.com](mailto:luisrenaatodev@gmail.com)
