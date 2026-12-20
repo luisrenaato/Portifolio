@@ -91,6 +91,9 @@ Site estático de apresentação: os projetos vivem nos repositórios e sites pr
 - **Funciona no celular?** Sim: o layout é flexível para celular, tablet e computador, e o efeito da foto responde ao dedo, não só ao mouse.
 - **E quem prefere menos movimento?** `prefers-reduced-motion` é respeitado: marquee, hero e revelações param, e a rolagem suave desliga.
 - **As fotos são mockups?** Não: são fotos dos projetos reais, com a identidade de cada um.
+- **Como fecho um projeto aberto?** Pelo botão "Fechar ✕", clicando fora do painel ou com a tecla Esc — o painel é um `<dialog>` nativo aberto com `showModal()`.
+- **Dá para navegar só pelo teclado?** Sim: links e botões mostram contorno visível ao receber foco (`:focus-visible`), e as seções têm navegação rotulada.
+- **O site coleta dados de quem visita?** Não há coleta no código próprio: sem analytics, sem `fetch` e sem `localStorage` — é só apresentação, e o contato acontece pelos links de e-mail e redes.
 
 ## 📬 Contato
 
