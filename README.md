@@ -84,6 +84,14 @@ python3 -m http.server 8000
 
 Site estático de apresentação: os projetos vivem nos repositórios e sites próprios, linkados a partir daqui. As fotos são dos projetos reais, não mockups.
 
+## ❓ Perguntas frequentes
+
+- **Precisa instalar alguma coisa?** Não: é HTML, CSS e JavaScript puros, sem build nem framework. Abrir o `index.html` já funciona; o Live Server ou `python3 -m http.server` são só conveniência.
+- **Os projetos abrem aqui dentro?** Não: clicar num trabalho abre a foto real, a stack e os links; o projeto em si vive no repositório e no site próprios, linkados a partir daqui.
+- **Funciona no celular?** Sim: o layout é flexível para celular, tablet e computador, e o efeito da foto responde ao dedo, não só ao mouse.
+- **E quem prefere menos movimento?** `prefers-reduced-motion` é respeitado: marquee, hero e revelações param, e a rolagem suave desliga.
+- **As fotos são mockups?** Não: são fotos dos projetos reais, com a identidade de cada um.
+
 ## 📬 Contato
 
 - E-mail: [luisrenaatodev@gmail.com](mailto:luisrenaatodev@gmail.com)
