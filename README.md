@@ -101,6 +101,8 @@ Site estático de apresentação: os projetos vivem nos repositórios e sites pr
 
 - **O leitor de tela lê o grão e a faixa rolante?** Não: os dois são decorativos e marcados com `aria-hidden="true"`, então o leitor de tela vai direto ao conteúdo. A foto e a pixel art têm texto alternativo próprio, e a figura avisa que passar o mouse ou o dedo revela a pixel art só no círculo.
 
+- **Ao abrir outro projeto, ele começa do topo?** Sim: o diálogo zera a rolagem ao abrir (`dlg.scrollTop=0` em `script.js`), então cada trabalho abre pelo começo, e o fundo atrás do painel escurece (`dialog::backdrop` com preto a 78% em `style.css`) para destacar a foto e os links.
+
 ## 📬 Contato
 
 - E-mail: [luisrenaatodev@gmail.com](mailto:luisrenaatodev@gmail.com)
